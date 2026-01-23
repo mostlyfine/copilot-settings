@@ -1,3 +1,4 @@
 {
-  "chat.useAgentSkills": true
+  "chat.useAgentSkills": true,
+  "chat.customAgentInSubagent.enabled": true
 }
