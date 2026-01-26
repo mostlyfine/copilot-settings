@@ -1,5 +1,10 @@
 {
   "chat.useAgentSkills": true,
   "chat.customAgentInSubagent.enabled": true,
-  "chat.useNestedAgentsMdFiles": true
+  "chat.useNestedAgentsMdFiles": true,
+  "chat.agent.maxRequests": 1000,
+  "chat.checkpoints.enabled": true,
+  "github.copilot.chat.agent.autoFix": true,
+  "github.copilot.chat.useResponsesApi": true,
+  "github.copilot.chat.responsesApiReasoningEffort": "high"
 }
